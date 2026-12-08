@@ -1,0 +1,5 @@
+# RoundTab
+
+/.gno/
+/build/
+*.log
