@@ -7,6 +7,7 @@ RoundTab is a Gno realm: it keeps a shared ledger for a group, works out what ea
 - **Live on the Gno.land testnet (Onyx, `onyx-1`)**: <https://onyx.testnets.gno.land/r/g1ee9w3lnl2z5lqgg2tmyr95x5a4q6dhq8dd96hs/roundtab/v3>
 - **A real tab with four members**: <https://onyx.testnets.gno.land/r/g1ee9w3lnl2z5lqgg2tmyr95x5a4q6dhq8dd96hs/roundtab/v3:tab/1>
 - **Receipt audit of that tab**: <https://onyx.testnets.gno.land/r/g1ee9w3lnl2z5lqgg2tmyr95x5a4q6dhq8dd96hs/roundtab/v3:tab/1/ledger>
+- **Demo video (1m 28s)**: <https://youtu.be/4pKKD5gTWRg>
 
 ![Home](screenshots/01-home.png)
 
